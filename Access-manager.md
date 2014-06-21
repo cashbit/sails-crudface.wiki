@@ -1,3 +1,5 @@
+**In Alpha from version 0.2.1**
+
 With "Access manager" you can manage access and rights for users on single records.
 
 Records visibility is often based on users grouping by business lines, markets, products category, geographical areas and roles such as marketing, sales, after sales and so on.
