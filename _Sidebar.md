@@ -1,3 +1,4 @@
 - [Home](home)
 - [Install](install)
 - [Example](example)
+- [Configure](Crud-configuration-file-specifications)
