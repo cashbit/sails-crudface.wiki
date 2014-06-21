@@ -2,3 +2,4 @@
 - [Install](install)
 - [Example](example)
 - [Configure](Crud-configuration-file-specifications)
+- [Controller API](Controller-API)
