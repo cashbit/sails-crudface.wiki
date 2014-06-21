@@ -1,4 +1,3 @@
-## [Install](id:install)
 First of all, you need an existing sails project ([see here if you want to create a new sailsjs project](http://sailsjs.org/#!getStarted)), **beware: use the --linker option creating the new project**).
 
 ```
