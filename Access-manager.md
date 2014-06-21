@@ -91,6 +91,18 @@ From the example you can see that:
 2. When the record well be showed, we will filter the record by ```userGroup```
 3. For each record, we check if the user has the role that can edit the record (only if the record belongs to the same user group)
 
+#### record._crudConfig object
+
+In this property for each record we can set the flags the index view will use to show the buttons for each record: show, edit, delete.
+The default record._crudConfig structure is:
+
+```
+record._crudConfig = {
+   canShow : true,
+   canEdit : true,
+   canDelete : true
+}
+```
 ### How can i write the most of my application and activate the Access Manager later ?
 
 This question came out when i want to develop the application and decide later the access policy.
