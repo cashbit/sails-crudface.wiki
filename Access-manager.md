@@ -34,6 +34,27 @@ module.exports.getFilter = function(req,res,cb){
 module.exports.beforeIndex = function(req,res,record,cb){
  ...
 } ;
+
+// Called before show a record with REST:<controllername>/show/<id>
+module.exports.beforeShow = function(req,res,record,cb){
+ ...
+ // throw an error to prevent showing the record
+ cb(new Error("user cannot see this record"));
+} ;
+
+// Called before showing a record for update and before updating the record
+module.exports.beforeUpdate = function(req,res,record,cb){
+ ...
+ // throw an error to prevent record editing
+ cb(new Error("user cannot edit this record"));
+} ;
+
+// Called before deleting a record
+module.exports.beforeDelete = function(req,res,record,cb){
+ ...
+ // throw an error to prevent record deletion
+ cb(new Error("user cannot delete this record"));
+} ;
 ```
 
 and declare the service name in the ```accessManager``` property in the ```crudconfig``` file.
