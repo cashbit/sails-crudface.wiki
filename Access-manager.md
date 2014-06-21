@@ -35,3 +35,19 @@ and declare the service name in the ```accessManager``` property in the ```crudc
 
 So each controller can use the same or different services to manage the user rights.
 
+Lets see an example:
+
+```
+{
+    "prettyName"  : "Contact",
+
+    "fieldsConfig": [
+        {"name": "firstname", "ines": "ines", "type": "text"},
+        {"name": "lastname", "ines": "ines", "type": "text"},
+        {"name": "email", "ines": "nes", "type": "text"},
+        {"name": "phone", "ines": "nes", "type": "text"},
+        {"name": "birthdate", "ines":"nes", "type": "date"}
+    ],
+
+}
+```
