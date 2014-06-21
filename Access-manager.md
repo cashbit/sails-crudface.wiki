@@ -18,14 +18,17 @@ With Sails comes the possibility to centralize code in the Services folder.
 So you can write a Service exporting the following methods:
 
 ```
+// Called when the user click "Save" in the "new" view
 module.exports.beforeCreate = function(req,res,newObj,cb){
  ...
 } ;
 
+// Called before finding records for the index view
 module.exports.getFilter = function(req,res,cb){
  ...
 };
 
+// Called for each record extracted in the index view
 module.exports.beforeIndex = function(req,res,record,cb){
  ...
 } ;
@@ -37,6 +40,7 @@ So each controller can use the same or different services to manage the user rig
 
 Lets see an example:
 
+ContactCrudConfig.js
 ```
 {
     "prettyName"  : "Contact",
@@ -49,5 +53,38 @@ Lets see an example:
         {"name": "birthdate", "ines":"nes", "type": "date"}
     ],
 
+    "accessManager" : "myAccessManager"
 }
 ```
+
+myAccessManager.js (in the service folder)
+
+```
+module.exports.beforeCreate = function(req,res,newObj,cb){
+ newObj.userGroup = req.session.User.group ;
+} ;
+
+module.exports.getFilter = function(req,res,cb){
+ cb(null,{userGroup:req.session.User.group});
+};
+
+module.exports.beforeIndex = function(req,res,record,cb){
+ record._crudConfig.canEdit = false ;
+ if (
+     req.session.User.role === 'marketing' 
+     &&
+     req.target.controller === 'contact'
+     &&
+     req.session.User.userGroup === record.userGroup
+    ){
+    record._crudConfig.canEdit = true ; 
+ }
+ cb(); 
+} ;
+```
+
+From the example you can see that:
+
+1. For each new record we copy the property ```userGroup``` from the User to the new record.
+2. When the record well be showed, we will filter the record by ```userGroup```
+3. For each record, we check if the user has the role that can edit the record (only if the record belongs to the same user group)
