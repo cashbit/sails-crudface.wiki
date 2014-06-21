@@ -59,3 +59,9 @@ So copy the ```_crudtemplate``` folder in the ```contact``` in the ```view``` fo
 Open the browser at [```http://localhost:1337/contact```](http://localhost:1337/contact)
 
 Enjoy !!
+
+## Complete example
+
+In the ```example``` folder you can find a complete example you can use for a starting point.
+The example presents a Contact model/controller and a Customer model/controller, with a relationship contact->Customer and can be used for a starting point for a complete application.
+The example can work in a complete sails setup with all the [Installation](#install) steps completed.
