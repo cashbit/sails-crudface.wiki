@@ -88,3 +88,17 @@ From the example you can see that:
 1. For each new record we copy the property ```userGroup``` from the User to the new record.
 2. When the record well be showed, we will filter the record by ```userGroup```
 3. For each record, we check if the user has the role that can edit the record (only if the record belongs to the same user group)
+
+### How can i write the most of my application and activate the Access Manager later ?
+
+This question came out when i want to develop the application and decide later the access policy.
+Normally you should edit the crudconfig file for every controller where you want to add the access manager.
+If you have a lot of controllers you can skip the step of adding the "accessManager" property in each controller.
+This is possible because "by default" the controller search for a default access manager service called "sails-crudface-accessmanager".
+
+So, when you decide to activate the access manager feature for your application the only need you have to do is to create a "sails-crudface-accessmanager.js" file in the service folder and fill it with the above methods.
+
+From this moment every controller in the application will try to execute the exported methods of the sails-crudface-accessmanager service when the user will access the corresponding index view.
+
+So you can declare some standard access logics in the sails-crudface-accessmanager service and declare other particular logics in other services you will declare in the ```accessManager``` property for some particular controllers.
+
