@@ -4,3 +4,4 @@
 - [Configure](Crud-configuration-file-specifications)
 - [Controller API](Controller-API)
 - [Runtime browser Javascript API](Runtime-browser-javascript-API)
+- [Access manager](Access-manager)
