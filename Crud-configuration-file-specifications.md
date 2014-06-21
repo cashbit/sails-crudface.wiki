@@ -519,3 +519,88 @@ The keys in detail configuration are:
 - ```addEnabled```: false to hide the "Add" button
 - ```addPosition```: can be "top" or "bottom" or "both"
 - ```label```: optional
+
+## Addendum
+
+### Attachments
+
+In the ```show``` view is possible to have a drop zone where the user can drop files as attachments to the actual record.
+
+Add this two settings to the CrudConfig file:
+
+```
+"showAttachments" : true,
+"attachmentIsPublic": true
+```
+If ```attachmentIsPublic``` all the attachments for that record will be visible for all users, otherwise will be visible only for the same user that uploaded the file.
+
+
+### Sorting
+
+Default sorting is defined automatically on fields with ```"inname":true```.
+Otherwise you can set ```fieldSort``` like following:
+
+```
+"fieldSort":{
+	"lastname":1,
+	"firstname":1
+},
+```
+
+See [waterline docs](https://github.com/balderdashy/waterline-docs/blob/master/query-language.md) for more.
+
+Example, sorting contacts by lastname,firstname and finally by birthdate (descending) :
+
+
+```
+{
+    "prettyName"  : "Contact",
+        
+    "facets": [
+        {"field": "department", "option": "department", "caption":"Department"}
+    ],
+    
+	"layout" : [
+        {
+          "section": "", "rows": [
+            {"firstname":6, "lastname":6}
+          ]
+        },
+        {
+            "section":"Details","rows":[
+                {"email":8, "phone":4},
+                {"birthdate":4,"department":8}
+            ]
+        }
+    ],
+       
+    "fieldSort":{
+		"lastname":1,
+		"firstname":1,
+		"birthdate":0
+	}, 
+	
+    "fieldsConfig": [
+        {"name": "firstname", "ines": "ines", "type": "text", "inname":true},
+        {"name": "lastname", "ines": "ines", "type": "text"},
+        {"name": "email", "ines": "nes", "type": "text"},
+        {"name": "phone", "ines": "nes", "type": "text"},
+        {"name": "birthdate", "ines":"nes", "type": "date"},
+        {
+        	"name": "department", 
+        	"ines":"ines", 
+        	"type":"buttongroup", 
+        	"options":["Admin","Development","Sales"]
+        }
+    ]
+}
+```
+
+Please note: the ```fieldSort``` property can be used in the field type ```detail``` too.
+
+
+### Distinct
+
+Sometimes you need to display only distinct records, based on a comparison field.
+You can set ```distinctFieldName``` with the name of the comparison field.
+For example, ```id```.
