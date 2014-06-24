@@ -43,7 +43,7 @@ module.exports.beforeShow = function(req,res,record,cb){
 } ;
 
 // Called before showing a record for update and before updating the record
-module.exports.beforeUpdate = function(req,res,record,cb){
+module.exports.beforeUpdate = function(req,res,actualRecord,newValues,cb){
  ...
  // throw an error to prevent record editing
  cb(new Error("user cannot edit this record"));
