@@ -1,5 +1,6 @@
 - [Home](home)
 - [Install](install)
+- [Install on Sails 0.10](Install-on-Sails-0.10)
 - [Example](example)
 - [Configure](Crud-configuration-file-specifications)
 - [Controller API](Controller-API)
