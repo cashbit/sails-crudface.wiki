@@ -27,8 +27,8 @@ The following steps are needed to add the necessary assets to your sails project
 - Add the ```bootstrap form helpers``` ([download](http://bootstrapformhelpers.com/)) (free version it's OK) -- I didn't apply this step.
 - Copy files from the components. Is that the "right" way?
 ```
-$ cp -R node_modules/sails-crudface/components/_crud/ views/.
-$ cp -R node_modules/sails-crudface/components/_crudtemplate/ views/.
+$ cp -R node_modules/sails-crudface/components/_crud views/.
+$ cp -R node_modules/sails-crudface/components/_crudtemplate views/.
 $ cp node_modules/sails-crudface/components/_crud.js assets/js/
 ```
 - FileUploads controller and model: in order to manage not only text, date and number fields but file attachments too, you need to:
