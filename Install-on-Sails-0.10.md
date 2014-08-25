@@ -22,7 +22,7 @@ The following steps are needed to add the necessary assets to your sails project
 <!-- Latest compiled and minified JavaScript -->
 <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
 <!-- Latest compiled and minified JavaScript -->
-<script src="assets/js/_crud.js"></script>
+<script src="/js/_crud.js"></script>
 ```
 - Add the ```bootstrap form helpers``` ([download](http://bootstrapformhelpers.com/)) (free version it's OK) -- I didn't apply this step.
 - Copy files from the components. Is that the "right" way?
