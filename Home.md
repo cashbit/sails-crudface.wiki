@@ -32,6 +32,7 @@ For example: ```http://localhost:1337/contact```, will show the list of contact 
 - ```new```: presents the view to add a new contact
 - ```show```: presents the view to display one specificied contact by ```id```
 - ```edit```: presents the view to edit one specified contact by ```id```
+- ```config```: sends back to client the controller configuration
 
 Example for index: ```http://localhost:1337/contact/```
 
@@ -40,6 +41,8 @@ Example for new: ```http://localhost:1337/contact/new```
 Example for show: ```http://localhost:1337/contact/show/52fa26c7322e9fe034000027```
 
 Example for edit: ```http://localhost:1337/contact/edit/52fa26c7322e9fe034000027```
+
+Example for config: ```http://localhost:1337/contact/config```
 
 It works both with SQL and NOSQL database adapters.
 
