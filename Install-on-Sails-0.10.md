@@ -24,6 +24,13 @@ The following steps are needed to add the necessary assets to your sails project
 <!-- Latest compiled and minified JavaScript -->
 <script src="/js/_crud.js"></script>
 ```
+
+> Be careful not to put the links between
+>` <!--SCRIPTS-->`
+>` <!--SCRIPTS END-->`
+> or they will be overwritten.
+> Source: http://stackoverflow.com/questions/24478006/jquery-is-not-loaded-from-cdn-in-layout-ejs-in-sails-js
+
 - Add the ```bootstrap form helpers``` ([download](http://bootstrapformhelpers.com/)) (free version it's OK) -- I didn't apply this step.
 - Copy files from the components. Is that the "right" way?
 ```
