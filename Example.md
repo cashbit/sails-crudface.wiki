@@ -15,7 +15,7 @@ The first requirement is to have a model and a controller, so we will call the m
 sails generate contact
 
 // in sails 0.10+
-sails generate api user
+sails generate api contact
 
 
 ```
