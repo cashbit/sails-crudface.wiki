@@ -190,7 +190,7 @@ The array containing the complete list of controls of the view.
 
 As mentioned above, each list element must have at least 3 properties:
 
-- ```name```: the model 'fieldname' where the entered data will be stored and later readed
+- ```name```: the model 'fieldname' where the entered data will be stored and later readed (don't use spaces)
 - ```type```: the kind of control will be displayed (textfield, calendar, dropdown, ...)
 - ```ines```: in witch view the control will be displayed (see above: Who is ines?)
 
