@@ -311,7 +311,7 @@ In the ```new``` and ```edit``` views will be displayed as the type:text, otherw
 ##### type: textarea
 
 ```
-{"name": "notes", "ines": "nes", "type": "textarea"}
+{"name": "notes", "ines": "nes", "type": "textarea", "rows": 10}  // rows default = 5
 ```
 
 ##### type: checkbox
